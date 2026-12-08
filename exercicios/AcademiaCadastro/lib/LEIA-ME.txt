@@ -1,0 +1,7 @@
+Coloque aqui o driver JDBC do SQL Server com o nome mssql-jdbc.jar
+
+1. Baixe o driver (Microsoft JDBC Driver for SQL Server) e pegue o .jar
+   da pasta que corresponde ao seu JDK (ex.: mssql-jdbc-12.x.x.jre11.jar).
+2. Copie o arquivo para esta pasta (lib) e renomeie para mssql-jdbc.jar.
+3. Se preferir, no NetBeans clique com o botao direito em Libraries,
+   Add JAR/Folder e escolha o arquivo.
